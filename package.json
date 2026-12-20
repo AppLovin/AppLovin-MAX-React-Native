@@ -14,6 +14,7 @@
     "android",
     "ios",
     "react-native-applovin-max.podspec",
+    "Package.swift",
     "package.json",
     "!ios/build",
     "!android/build",
@@ -117,6 +118,9 @@
         }
       ]
     ]
+  },
+  "swiftpmConfig": {
+    "name": "react-native-applovin-max"
   },
   "codegenConfig": {
     "name": "RNAppLovinMAXSpec",

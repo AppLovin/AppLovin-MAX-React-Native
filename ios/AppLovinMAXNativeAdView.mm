@@ -6,7 +6,10 @@
 //
 
 #import <React/RCTUIManagerUtils.h>
+// React Native 0.87 removed this header
+#if __has_include(<React/RCTImageView.h>)
 #import <React/RCTImageView.h>
+#endif
 #import <AppLovinSDK/AppLovinSDK.h>
 #import "AppLovinMAX.h"
 #import "AppLovinMAXNativeAdView.h"
@@ -18,7 +21,7 @@
 #import <react/renderer/components/RNAppLovinMAXSpec/Props.h>
 #import <react/renderer/components/RNAppLovinMAXSpec/RCTComponentViewHelpers.h>
 #import <React/RCTConversions.h>
-#import "RCTFabricComponentsPlugins.h"
+#import <React/RCTFabricComponentsPlugins.h>
 
 @interface RCTBridge (Private)
 + (RCTBridge *)currentBridge;
