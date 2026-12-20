@@ -17,7 +17,7 @@
 #import <react/renderer/components/RNAppLovinMAXSpec/Props.h>
 #import <react/renderer/components/RNAppLovinMAXSpec/RCTComponentViewHelpers.h>
 #import <React/RCTConversions.h>
-#import "RCTFabricComponentsPlugins.h"
+#import <React/RCTFabricComponentsPlugins.h>
 
 using namespace facebook::react;
 

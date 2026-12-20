@@ -1,4 +1,7 @@
 ## Versions
+## x.x.x
+* iOS: add a `Package.swift`, so the module builds with React Native's Swift Package Manager support (React Native 0.88 or later). It gets the AppLovin SDK from `AppLovin-MAX-Swift-Package`.
+* iOS: fix the build on React Native 0.87 or later, which removed `RCTImageView.h`.
 ## 9.6.0
 * Depend on Android SDK 13.6.3 and iOS SDK 13.6.3.
 ## 9.5.1
