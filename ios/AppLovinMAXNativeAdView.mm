@@ -6,7 +6,6 @@
 //
 
 #import <React/RCTUIManagerUtils.h>
-#import <React/RCTImageView.h>
 #import <AppLovinSDK/AppLovinSDK.h>
 #import "AppLovinMAX.h"
 #import "AppLovinMAXNativeAdView.h"
